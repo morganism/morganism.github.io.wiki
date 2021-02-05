@@ -1,0 +1,1 @@
+Copyleft, all rights reversed.
